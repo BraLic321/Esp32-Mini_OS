@@ -1,0 +1,1339 @@
+
+Discarded input sections
+
+ .data          0x00000000        0x0 build\startup.o
+ .bss           0x00000000        0x0 build\startup.o
+ .xt.lit        0x00000000        0x8 build\startup.o
+ .xt.prop       0x00000000       0x48 build\startup.o
+ .text          0x00000000        0x0 build\vectors.o
+ .data          0x00000000        0x0 build\vectors.o
+ .bss           0x00000000        0x0 build\vectors.o
+ .xt.prop       0x00000000       0xe4 build\vectors.o
+ .data          0x00000000        0x0 build\context.o
+ .bss           0x00000000        0x0 build\context.o
+ .xt.lit        0x00000000        0x8 build\context.o
+ .xt.prop       0x00000000       0x60 build\context.o
+ .text          0x00000000        0x0 build\main.o
+ .data          0x00000000        0x0 build\main.o
+ .bss           0x00000000        0x0 build\main.o
+ .comment       0x00000000       0x30 build\main.o
+ .xt.lit        0x00000000        0x8 build\main.o
+ .xt.prop       0x00000000       0x24 build\main.o
+ .text          0x00000000        0x0 build\kernel.o
+ .data          0x00000000        0x0 build\kernel.o
+ .bss           0x00000000        0x0 build\kernel.o
+ .comment       0x00000000       0x30 build\kernel.o
+ .xt.lit        0x00000000       0x30 build\kernel.o
+ .xt.prop       0x00000000      0x24c build\kernel.o
+ .text          0x00000000        0x0 build\task.o
+ .data          0x00000000        0x0 build\task.o
+ .bss           0x00000000        0x0 build\task.o
+ .text.wq_push  0x00000000       0x18 build\task.o
+ .text.wq_remove
+                0x00000000       0x2c build\task.o
+ .comment       0x00000000       0x30 build\task.o
+ .xt.lit        0x00000000       0x48 build\task.o
+ .xt.prop       0x00000000      0x510 build\task.o
+ .literal.os_malloc
+                0x00000000        0x4 build\syscall.o
+ .literal.os_free
+                0x00000000        0x4 build\syscall.o
+ .text          0x00000000        0x0 build\syscall.o
+ .data          0x00000000        0x0 build\syscall.o
+ .bss           0x00000000        0x0 build\syscall.o
+ .text.os_ticks
+                0x00000000        0xd build\syscall.o
+ .text.os_malloc
+                0x00000000        0x6 build\syscall.o
+ .text.os_free  0x00000000        0x6 build\syscall.o
+ .comment       0x00000000       0x30 build\syscall.o
+ .xt.lit        0x00000000       0x28 build\syscall.o
+ .xt.prop       0x00000000      0x4c8 build\syscall.o
+ .text          0x00000000        0x0 build\klib.o
+ .data          0x00000000        0x0 build\klib.o
+ .bss           0x00000000        0x0 build\klib.o
+ .text.memmove  0x00000000       0x2f build\klib.o
+ .text.memcmp   0x00000000       0x24 build\klib.o
+ .text.strlen   0x00000000       0x1a build\klib.o
+ .comment       0x00000000       0x30 build\klib.o
+ .xt.lit        0x00000000       0x18 build\klib.o
+ .xt.prop       0x00000000      0xa50 build\klib.o
+ .text          0x00000000        0x0 build\scheduler.o
+ .data          0x00000000        0x0 build\scheduler.o
+ .bss           0x00000000        0x0 build\scheduler.o
+ .comment       0x00000000       0x30 build\scheduler.o
+ .xt.lit        0x00000000       0x18 build\scheduler.o
+ .xt.prop       0x00000000      0x108 build\scheduler.o
+ .text          0x00000000        0x0 build\round_robin.o
+ .data          0x00000000        0x0 build\round_robin.o
+ .bss           0x00000000        0x0 build\round_robin.o
+ .comment       0x00000000       0x30 build\round_robin.o
+ .xt.lit        0x00000000       0x10 build\round_robin.o
+ .xt.prop       0x00000000       0xb4 build\round_robin.o
+ .text          0x00000000        0x0 build\priority.o
+ .data          0x00000000        0x0 build\priority.o
+ .bss           0x00000000        0x0 build\priority.o
+ .comment       0x00000000       0x30 build\priority.o
+ .xt.lit        0x00000000       0x18 build\priority.o
+ .xt.prop       0x00000000      0x108 build\priority.o
+ .text          0x00000000        0x0 build\heap.o
+ .data          0x00000000        0x0 build\heap.o
+ .bss           0x00000000        0x0 build\heap.o
+ .comment       0x00000000       0x30 build\heap.o
+ .xt.lit        0x00000000       0x28 build\heap.o
+ .xt.prop       0x00000000      0x27c build\heap.o
+ .text          0x00000000        0x0 build\stack.o
+ .data          0x00000000        0x0 build\stack.o
+ .bss           0x00000000        0x0 build\stack.o
+ .comment       0x00000000       0x30 build\stack.o
+ .xt.lit        0x00000000       0x18 build\stack.o
+ .xt.prop       0x00000000      0x108 build\stack.o
+ .text          0x00000000        0x0 build\semaphore.o
+ .data          0x00000000        0x0 build\semaphore.o
+ .bss           0x00000000        0x0 build\semaphore.o
+ .comment       0x00000000       0x30 build\semaphore.o
+ .xt.lit        0x00000000       0x10 build\semaphore.o
+ .xt.prop       0x00000000       0xb4 build\semaphore.o
+ .text          0x00000000        0x0 build\mutex.o
+ .data          0x00000000        0x0 build\mutex.o
+ .bss           0x00000000        0x0 build\mutex.o
+ .comment       0x00000000       0x30 build\mutex.o
+ .xt.lit        0x00000000       0x18 build\mutex.o
+ .xt.prop       0x00000000      0x12c build\mutex.o
+ .text          0x00000000        0x0 build\queue.o
+ .data          0x00000000        0x0 build\queue.o
+ .bss           0x00000000        0x0 build\queue.o
+ .comment       0x00000000       0x30 build\queue.o
+ .xt.lit        0x00000000       0x10 build\queue.o
+ .xt.prop       0x00000000       0xd8 build\queue.o
+ .text          0x00000000        0x0 build\soc.o
+ .data          0x00000000        0x0 build\soc.o
+ .bss           0x00000000        0x0 build\soc.o
+ .comment       0x00000000       0x30 build\soc.o
+ .xt.lit        0x00000000       0x10 build\soc.o
+ .xt.prop       0x00000000       0x84 build\soc.o
+ .text          0x00000000        0x0 build\gpio.o
+ .data          0x00000000        0x0 build\gpio.o
+ .bss           0x00000000        0x0 build\gpio.o
+ .comment       0x00000000       0x30 build\gpio.o
+ .xt.lit        0x00000000       0x20 build\gpio.o
+ .xt.prop       0x00000000      0x144 build\gpio.o
+ .literal.uart_write
+                0x00000000        0x8 build\uart.o
+ .text          0x00000000        0x0 build\uart.o
+ .data          0x00000000        0x0 build\uart.o
+ .bss           0x00000000        0x0 build\uart.o
+ .text.uart_write
+                0x00000000       0x27 build\uart.o
+ .comment       0x00000000       0x30 build\uart.o
+ .xt.lit        0x00000000       0x20 build\uart.o
+ .xt.prop       0x00000000       0xfc build\uart.o
+ .literal.timer_delay_us
+                0x00000000        0x8 build\timer.o
+ .text          0x00000000        0x0 build\timer.o
+ .data          0x00000000        0x0 build\timer.o
+ .bss           0x00000000        0x0 build\timer.o
+ .text.timer_cycles
+                0x00000000        0x5 build\timer.o
+ .text.timer_delay_us
+                0x00000000       0x1f build\timer.o
+ .comment       0x00000000       0x30 build\timer.o
+ .xt.lit        0x00000000       0x18 build\timer.o
+ .xt.prop       0x00000000      0x114 build\timer.o
+ .text          0x00000000        0x0 build\shell.o
+ .data          0x00000000        0x0 build\shell.o
+ .bss           0x00000000        0x0 build\shell.o
+ .comment       0x00000000       0x30 build\shell.o
+ .xt.lit        0x00000000       0x78 build\shell.o
+ .xt.prop       0x00000000      0x678 build\shell.o
+ .text          0x00000000        0x0 build\tasks.o
+ .data          0x00000000        0x0 build\tasks.o
+ .bss           0x00000000        0x0 build\tasks.o
+ .comment       0x00000000       0x30 build\tasks.o
+ .xt.lit        0x00000000       0x58 build\tasks.o
+ .xt.prop       0x00000000      0x2e8 build\tasks.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+iram             0x40080000         0x00020000         xr
+dram             0x3ffb0000         0x00030000         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD build\startup.o
+LOAD build\vectors.o
+LOAD build\context.o
+LOAD build\main.o
+LOAD build\kernel.o
+LOAD build\task.o
+LOAD build\syscall.o
+LOAD build\klib.o
+LOAD build\scheduler.o
+LOAD build\round_robin.o
+LOAD build\priority.o
+LOAD build\heap.o
+LOAD build\stack.o
+LOAD build\semaphore.o
+LOAD build\mutex.o
+LOAD build\queue.o
+LOAD build\soc.o
+LOAD build\gpio.o
+LOAD build\uart.o
+LOAD build\timer.o
+LOAD build\shell.o
+LOAD build\tasks.o
+
+.iram           0x40080000     0x2b8c
+ *(.vectors)
+ .vectors       0x40080000      0x3c3 build\vectors.o
+                0x40080000                _vector_table
+                0x400803c4                        . = ALIGN (0x4)
+ *fill*         0x400803c3        0x1 
+ *(.literal .literal.*)
+ .literal       0x400803c4       0x10 build\startup.o
+                                 0x14 (size before relaxing)
+ .literal       0x400803d4        0x4 build\context.o
+                                 0x10 (size before relaxing)
+ .literal.boot_main
+                0x400803d8       0x24 build\main.o
+                                 0x5c (size before relaxing)
+ .literal.idle_task
+                0x400803fc        0x0 build\kernel.o
+                                  0x4 (size before relaxing)
+ .literal.kernel_running
+                0x400803fc        0x4 build\kernel.o
+ .literal.kernel_init
+                0x40080400       0x10 build\kernel.o
+                                 0x18 (size before relaxing)
+ .literal.kernel_start
+                0x40080410       0x18 build\kernel.o
+                                 0x24 (size before relaxing)
+ .literal.kernel_double_fault
+                0x40080428        0x4 build\kernel.o
+                                  0x8 (size before relaxing)
+ .literal.kernel_exc_dispatch
+                0x4008042c       0x24 build\kernel.o
+                                 0x58 (size before relaxing)
+ .literal.task_return
+                0x40080450        0x0 build\task.o
+                                  0x4 (size before relaxing)
+ .literal.task_create_at
+                0x40080450        0x8 build\task.o
+                                 0x28 (size before relaxing)
+ .literal.task_create_k
+                0x40080458        0x8 build\task.o
+                                 0x1c (size before relaxing)
+ .literal.task_terminate
+                0x40080460        0x8 build\task.o
+                                 0x10 (size before relaxing)
+ .literal.task_kill_k
+                0x40080468        0x0 build\task.o
+                                 0x14 (size before relaxing)
+ .literal.task_reap
+                0x40080468        0x4 build\task.o
+                                 0x10 (size before relaxing)
+ .literal.task_snapshot
+                0x4008046c        0x0 build\task.o
+                                  0x8 (size before relaxing)
+ .literal.task_state_name
+                0x4008046c        0x8 build\task.o
+ .literal.task_block_name
+                0x40080474        0x4 build\task.o
+                                  0x8 (size before relaxing)
+ .literal.os_console_init
+                0x40080478        0x4 build\syscall.o
+                                  0x8 (size before relaxing)
+ .literal.syscall_handle
+                0x4008047c        0x4 build\syscall.o
+                                 0x3c (size before relaxing)
+ .literal.os_printf
+                0x40080480        0x4 build\syscall.o
+                                 0x14 (size before relaxing)
+ .literal.kputc
+                0x40080484        0x4 build\klib.o
+                                  0x8 (size before relaxing)
+ .literal.kvprintf
+                0x40080488       0x14 build\klib.o
+ .literal.kprintf
+                0x4008049c        0x0 build\klib.o
+                                  0x8 (size before relaxing)
+ .literal.sched_select
+                0x4008049c        0xc build\scheduler.o
+                                 0x10 (size before relaxing)
+ .literal.sched_name
+                0x400804a8        0x0 build\scheduler.o
+                                  0x4 (size before relaxing)
+ .literal.sched_max_ready_prio
+                0x400804a8        0x8 build\scheduler.o
+ .literal.rr_pick
+                0x400804b0        0x0 build\round_robin.o
+                                  0x4 (size before relaxing)
+ .literal.rr_check
+                0x400804b0        0x0 build\round_robin.o
+                                  0x8 (size before relaxing)
+ .literal.prio_pick
+                0x400804b0        0x0 build\priority.o
+                                  0x4 (size before relaxing)
+ .literal.prio_check
+                0x400804b0        0x0 build\priority.o
+                                  0x4 (size before relaxing)
+ .literal.prio_np_check
+                0x400804b0        0x0 build\priority.o
+                                  0x4 (size before relaxing)
+ .literal.heap_init
+                0x400804b0        0xc build\heap.o
+ .literal.heap_set_policy
+                0x400804bc        0x4 build\heap.o
+ .literal.heap_alloc
+                0x400804c0        0x8 build\heap.o
+                                 0x14 (size before relaxing)
+ .literal.heap_free
+                0x400804c8        0x4 build\heap.o
+                                 0x10 (size before relaxing)
+ .literal.heap_get_stats
+                0x400804cc        0x0 build\heap.o
+                                 0x1c (size before relaxing)
+ .literal.stack_alloc
+                0x400804cc        0x4 build\stack.o
+                                  0x8 (size before relaxing)
+ .literal.stack_overflowed
+                0x400804d0        0x0 build\stack.o
+                                  0x4 (size before relaxing)
+ .literal.stack_used
+                0x400804d0        0x0 build\stack.o
+                                  0x4 (size before relaxing)
+ .literal.ksem_wait
+                0x400804d0        0x0 build\semaphore.o
+                                  0x8 (size before relaxing)
+ .literal.ksem_post
+                0x400804d0        0x4 build\semaphore.o
+                                  0x8 (size before relaxing)
+ .literal.kmutex_lock
+                0x400804d4        0x0 build\mutex.o
+                                  0x8 (size before relaxing)
+ .literal.kmutex_unlock
+                0x400804d4        0x0 build\mutex.o
+                                  0xc (size before relaxing)
+ .literal.kmutex_release_if_owner
+                0x400804d4        0x0 build\mutex.o
+                                  0x8 (size before relaxing)
+ .literal.kqueue_send
+                0x400804d4        0x0 build\queue.o
+                                 0x10 (size before relaxing)
+ .literal.kqueue_recv
+                0x400804d4        0x0 build\queue.o
+                                 0x10 (size before relaxing)
+ .literal.soc_init
+                0x400804d4       0x24 build\soc.o
+                                 0x28 (size before relaxing)
+ .literal.soc_reset
+                0x400804f8        0x8 build\soc.o
+ .literal.gpio_mode
+                0x40080500       0x24 build\gpio.o
+ .literal.gpio_write
+                0x40080524        0x8 build\gpio.o
+ .literal.gpio_toggle
+                0x4008052c        0x4 build\gpio.o
+                                  0xc (size before relaxing)
+ .literal.gpio_read
+                0x40080530        0x8 build\gpio.o
+ .literal.uart_init
+                0x40080538        0x4 build\uart.o
+                                  0xc (size before relaxing)
+ .literal.uart_putc
+                0x4008053c        0x8 build\uart.o
+ .literal.uart_read
+                0x40080544        0x0 build\uart.o
+                                  0x8 (size before relaxing)
+ .literal.timer_init
+                0x40080544        0x8 build\timer.o
+                                  0xc (size before relaxing)
+ .literal.timer_isr
+                0x4008054c        0x0 build\timer.o
+                                  0xc (size before relaxing)
+ .literal.cmd_clear
+                0x4008054c        0x8 build\shell.o
+ .literal.cmd_uptime
+                0x40080554       0x10 build\shell.o
+                                 0x20 (size before relaxing)
+ .literal.cmd_help
+                0x40080564        0xc build\shell.o
+                                 0x10 (size before relaxing)
+ .literal.cmd_reboot
+                0x40080570        0x8 build\shell.o
+                                  0xc (size before relaxing)
+ .literal.cmd_regs
+                0x40080578       0x14 build\shell.o
+                                 0x30 (size before relaxing)
+ .literal.cmd_sched
+                0x4008058c       0x14 build\shell.o
+                                 0x30 (size before relaxing)
+ .literal.cmd_mem
+                0x400805a0       0x1c build\shell.o
+                                 0x38 (size before relaxing)
+ .literal.cmd_ps
+                0x400805bc       0x14 build\shell.o
+                                 0x40 (size before relaxing)
+ .literal.cmd_trace
+                0x400805d0       0x10 build\shell.o
+                                 0x1c (size before relaxing)
+ .literal.cmd_led
+                0x400805e0        0xc build\shell.o
+                                 0x30 (size before relaxing)
+ .literal.cmd_quantum
+                0x400805ec        0x4 build\shell.o
+                                 0x14 (size before relaxing)
+ .literal.cmd_run
+                0x400805f0       0x18 build\shell.o
+                                 0x30 (size before relaxing)
+ .literal.cmd_kill
+                0x40080608        0xc build\shell.o
+                                 0x1c (size before relaxing)
+ .literal.shell_task
+                0x40080614       0x18 build\shell.o
+                                 0x48 (size before relaxing)
+ .literal.shell_init
+                0x4008062c       0x10 build\shell.o
+ .literal.task_events
+                0x4008063c        0xc build\tasks.o
+                                 0x20 (size before relaxing)
+ .literal.task_heartbeat
+                0x40080648        0x0 build\tasks.o
+                                  0x8 (size before relaxing)
+ .literal.blink_task
+                0x40080648        0x0 build\tasks.o
+                                  0x8 (size before relaxing)
+ .literal.task_button
+                0x40080648        0x0 build\tasks.o
+                                 0x18 (size before relaxing)
+ .literal.task_consumer
+                0x40080648       0x1c build\tasks.o
+                                 0x3c (size before relaxing)
+ .literal.task_producer
+                0x40080664        0x8 build\tasks.o
+                                 0x3c (size before relaxing)
+ .literal.coop_task
+                0x4008066c        0x0 build\tasks.o
+                                  0x4 (size before relaxing)
+ .literal.ticker_task
+                0x4008066c        0x4 build\tasks.o
+                                 0x10 (size before relaxing)
+ .literal.recurse$isra$0
+                0x40080670        0x0 build\tasks.o
+                                  0x4 (size before relaxing)
+ .literal.overflow_task
+                0x40080670        0x8 build\tasks.o
+                                  0xc (size before relaxing)
+ .literal.demo_init
+                0x40080678       0x30 build\tasks.o
+                                 0x78 (size before relaxing)
+ *(.text .text.*)
+ .text          0x400806a8       0x32 build\startup.o
+                                 0x35 (size before relaxing)
+                0x400806a8                _start
+ *fill*         0x400806da        0x2 
+ .text          0x400806dc       0xb5 build\context.o
+                                 0xb8 (size before relaxing)
+                0x400806dc                _exc_common
+                0x40080736                _ctx_restore
+                0x4008077d                _os_first_run
+                0x40080788                _double_fault
+ *fill*         0x40080791        0x3 
+ .text.boot_main
+                0x40080794       0x87 build\main.o
+                0x40080794                boot_main
+ *fill*         0x4008081b        0x1 
+ .text.idle_task
+                0x4008081c       0x12 build\kernel.o
+ *fill*         0x4008082e        0x2 
+ .text.kernel_running
+                0x40080830        0x7 build\kernel.o
+                0x40080830                kernel_running
+ *fill*         0x40080837        0x1 
+ .text.kernel_init
+                0x40080838       0x36 build\kernel.o
+                0x40080838                kernel_init
+ *fill*         0x4008086e        0x2 
+ .text.kernel_start
+                0x40080870       0x62 build\kernel.o
+                0x40080870                kernel_start
+ *fill*         0x400808d2        0x2 
+ .text.kernel_double_fault
+                0x400808d4       0x1d build\kernel.o
+                0x400808d4                kernel_double_fault
+ *fill*         0x400808f1        0x3 
+ .text.kernel_exc_dispatch
+                0x400808f4      0x1a6 build\kernel.o
+                0x400808f4                kernel_exc_dispatch
+ *fill*         0x40080a9a        0x2 
+ .text.task_return
+                0x40080a9c        0xc build\task.o
+ .text.task_create_at
+                0x40080aa8      0x110 build\task.o
+                0x40080aa8                task_create_at
+ .text.task_create_k
+                0x40080bb8       0x64 build\task.o
+                0x40080bb8                task_create_k
+ .text.task_terminate
+                0x40080c1c       0x6f build\task.o
+                0x40080c1c                task_terminate
+ *fill*         0x40080c8b        0x1 
+ .text.task_kill_k
+                0x40080c8c       0xb2 build\task.o
+                0x40080c8c                task_kill_k
+ *fill*         0x40080d3e        0x2 
+ .text.task_reap
+                0x40080d40       0x45 build\task.o
+                0x40080d40                task_reap
+ *fill*         0x40080d85        0x3 
+ .text.task_snapshot
+                0x40080d88       0x42 build\task.o
+                0x40080d88                task_snapshot
+ *fill*         0x40080dca        0x2 
+ .text.task_state_name
+                0x40080dcc       0x16 build\task.o
+                0x40080dcc                task_state_name
+ *fill*         0x40080de2        0x2 
+ .text.task_block_name
+                0x40080de4       0x16 build\task.o
+                0x40080de4                task_block_name
+ *fill*         0x40080dfa        0x2 
+ .text.os_console_init
+                0x40080dfc        0x9 build\syscall.o
+                0x40080dfc                os_console_init
+ *fill*         0x40080e05        0x3 
+ .text.syscall_handle
+                0x40080e08      0x120 build\syscall.o
+                0x40080e08                syscall_handle
+ .text.os_printf
+                0x40080f28       0x6a build\syscall.o
+                0x40080f28                os_printf
+ *fill*         0x40080f92        0x2 
+ .text.kputc    0x40080f94       0x24 build\klib.o
+                0x40080f94                kputc
+ .text.kvprintf
+                0x40080fb8      0x5f3 build\klib.o
+                0x40080fb8                kvprintf
+ *fill*         0x400815ab        0x1 
+ .text.kprintf  0x400815ac       0x37 build\klib.o
+                0x400815ac                kprintf
+ *fill*         0x400815e3        0x1 
+ .text.sched_select
+                0x400815e4       0x32 build\scheduler.o
+                0x400815e4                sched_select
+ *fill*         0x40081616        0x2 
+ .text.sched_name
+                0x40081618        0x9 build\scheduler.o
+                0x40081618                sched_name
+ *fill*         0x40081621        0x3 
+ .text.sched_max_ready_prio
+                0x40081624       0x1a build\scheduler.o
+                0x40081624                sched_max_ready_prio
+ *fill*         0x4008163e        0x2 
+ .text.rr_pick  0x40081640       0x3d build\round_robin.o
+ *fill*         0x4008167d        0x3 
+ .text.rr_check
+                0x40081680       0x37 build\round_robin.o
+ *fill*         0x400816b7        0x1 
+ .text.prio_pick
+                0x400816b8       0x48 build\priority.o
+ .text.prio_check
+                0x40081700       0x37 build\priority.o
+ *fill*         0x40081737        0x1 
+ .text.prio_np_check
+                0x40081738       0x2c build\priority.o
+ .text.heap_init
+                0x40081764       0x26 build\heap.o
+                0x40081764                heap_init
+ *fill*         0x4008178a        0x2 
+ .text.heap_set_policy
+                0x4008178c        0x7 build\heap.o
+                0x4008178c                heap_set_policy
+ *fill*         0x40081793        0x1 
+ .text.heap_alloc
+                0x40081794       0x93 build\heap.o
+                0x40081794                heap_alloc
+ *fill*         0x40081827        0x1 
+ .text.heap_free
+                0x40081828       0x64 build\heap.o
+                0x40081828                heap_free
+ .text.heap_get_stats
+                0x4008188c       0x81 build\heap.o
+                0x4008188c                heap_get_stats
+ *fill*         0x4008190d        0x3 
+ .text.stack_alloc
+                0x40081910       0x35 build\stack.o
+                0x40081910                stack_alloc
+ *fill*         0x40081945        0x3 
+ .text.stack_overflowed
+                0x40081948       0x24 build\stack.o
+                0x40081948                stack_overflowed
+ .text.stack_used
+                0x4008196c       0x31 build\stack.o
+                0x4008196c                stack_used
+ *fill*         0x4008199d        0x3 
+ .text.ksem_wait
+                0x400819a0       0x2d build\semaphore.o
+                0x400819a0                ksem_wait
+ *fill*         0x400819cd        0x3 
+ .text.ksem_post
+                0x400819d0       0x2f build\semaphore.o
+                0x400819d0                ksem_post
+ *fill*         0x400819ff        0x1 
+ .text.kmutex_lock
+                0x40081a00       0x31 build\mutex.o
+                0x40081a00                kmutex_lock
+ *fill*         0x40081a31        0x3 
+ .text.kmutex_unlock
+                0x40081a34       0x39 build\mutex.o
+                0x40081a34                kmutex_unlock
+ *fill*         0x40081a6d        0x3 
+ .text.kmutex_release_if_owner
+                0x40081a70       0x31 build\mutex.o
+                0x40081a70                kmutex_release_if_owner
+ *fill*         0x40081aa1        0x3 
+ .text.kqueue_send
+                0x40081aa4       0x6a build\queue.o
+                0x40081aa4                kqueue_send
+ *fill*         0x40081b0e        0x2 
+ .text.kqueue_recv
+                0x40081b10       0x7b build\queue.o
+                0x40081b10                kqueue_recv
+ *fill*         0x40081b8b        0x1 
+ .text.soc_init
+                0x40081b8c       0x7a build\soc.o
+                0x40081b8c                soc_init
+ *fill*         0x40081c06        0x2 
+ .text.soc_reset
+                0x40081c08       0x16 build\soc.o
+                0x40081c08                soc_reset
+ *fill*         0x40081c1e        0x2 
+ .text.gpio_mode
+                0x40081c20       0x80 build\gpio.o
+                0x40081c20                gpio_mode
+ .text.gpio_write
+                0x40081ca0       0x1e build\gpio.o
+                0x40081ca0                gpio_write
+ *fill*         0x40081cbe        0x2 
+ .text.gpio_toggle
+                0x40081cc0       0x28 build\gpio.o
+                0x40081cc0                gpio_toggle
+ .text.gpio_read
+                0x40081ce8       0x37 build\gpio.o
+                0x40081ce8                gpio_read
+ *fill*         0x40081d1f        0x1 
+ .text.uart_init
+                0x40081d20       0x2a build\uart.o
+                0x40081d20                uart_init
+ *fill*         0x40081d4a        0x2 
+ .text.uart_putc
+                0x40081d4c       0x1e build\uart.o
+                0x40081d4c                uart_putc
+ *fill*         0x40081d6a        0x2 
+ .text.uart_read
+                0x40081d6c       0x1c build\uart.o
+                0x40081d6c                uart_read
+ .text.timer_init
+                0x40081d88       0x1f build\timer.o
+                0x40081d88                timer_init
+ *fill*         0x40081da7        0x1 
+ .text.timer_isr
+                0x40081da8       0x36 build\timer.o
+                0x40081da8                timer_isr
+ *fill*         0x40081dde        0x2 
+ .text.cmd_clear
+                0x40081de0        0x9 build\shell.o
+ *fill*         0x40081de9        0x3 
+ .text.cmd_uptime
+                0x40081dec       0x75 build\shell.o
+ *fill*         0x40081e61        0x3 
+ .text.cmd_help
+                0x40081e64       0x34 build\shell.o
+ .text.cmd_reboot
+                0x40081e98       0x19 build\shell.o
+ *fill*         0x40081eb1        0x3 
+ .text.cmd_regs
+                0x40081eb4       0xb1 build\shell.o
+ *fill*         0x40081f65        0x3 
+ .text.cmd_sched
+                0x40081f68       0x6d build\shell.o
+ *fill*         0x40081fd5        0x3 
+ .text.cmd_mem  0x40081fd8       0x83 build\shell.o
+ *fill*         0x4008205b        0x1 
+ .text.cmd_ps   0x4008205c       0xd5 build\shell.o
+ *fill*         0x40082131        0x3 
+ .text.cmd_trace
+                0x40082134       0x62 build\shell.o
+ *fill*         0x40082196        0x2 
+ .text.cmd_led  0x40082198       0x92 build\shell.o
+ *fill*         0x4008222a        0x2 
+ .text.cmd_quantum
+                0x4008222c       0x2d build\shell.o
+ *fill*         0x40082259        0x3 
+ .text.cmd_run  0x4008225c       0xef build\shell.o
+ *fill*         0x4008234b        0x1 
+ .text.cmd_kill
+                0x4008234c       0x44 build\shell.o
+ .text.shell_task
+                0x40082390      0x18f build\shell.o
+ *fill*         0x4008251f        0x1 
+ .text.shell_init
+                0x40082520       0x13 build\shell.o
+                0x40082520                shell_init
+ *fill*         0x40082533        0x1 
+ .text.task_events
+                0x40082534       0x53 build\tasks.o
+ *fill*         0x40082587        0x1 
+ .text.task_heartbeat
+                0x40082588       0x19 build\tasks.o
+ *fill*         0x400825a1        0x3 
+ .text.blink_task
+                0x400825a4       0x19 build\tasks.o
+ *fill*         0x400825bd        0x3 
+ .text.task_button
+                0x400825c0       0x51 build\tasks.o
+ *fill*         0x40082611        0x3 
+ .text.task_consumer
+                0x40082614       0x84 build\tasks.o
+ .text.task_producer
+                0x40082698       0x87 build\tasks.o
+ *fill*         0x4008271f        0x1 
+ .text.coop_task
+                0x40082720       0x2c build\tasks.o
+ .text.ticker_task
+                0x4008274c       0x2f build\tasks.o
+ *fill*         0x4008277b        0x1 
+ .text.recurse$isra$0
+                0x4008277c       0x30 build\tasks.o
+ .text.overflow_task
+                0x400827ac       0x1b build\tasks.o
+ *fill*         0x400827c7        0x1 
+ .text.demo_init
+                0x400827c8       0xd5 build\tasks.o
+                0x400827c8                demo_init
+ *fill*         0x4008289d        0x0 
+ *fill*         0x4008289d        0x0 
+ *fill*         0x4008289d        0x0 
+ *fill*         0x4008289d        0x0 
+ *fill*         0x4008289d        0x0 
+ *fill*         0x4008289d        0x0 
+ *fill*         0x4008289d        0x0 
+ *fill*         0x4008289d        0x0 
+ *fill*         0x4008289d        0x0 
+ *fill*         0x4008289d        0x0 
+ *fill*         0x4008289d        0x3 
+ .text.task_block
+                0x400828a0       0x26 build\task.o
+                0x400828a0                task_block
+ *fill*         0x400828c6        0x2 
+ .text.task_wake
+                0x400828c8       0x34 build\task.o
+                0x400828c8                task_wake
+ *fill*         0x400828fc        0x0 
+ *fill*         0x400828fc        0x0 
+ *fill*         0x400828fc        0x0 
+ .text.wq_pop   0x400828fc       0x2c build\task.o
+                0x400828fc                wq_pop
+ *fill*         0x40082928        0x0 
+ .text.os_create_task
+                0x40082928       0x1e build\syscall.o
+                0x40082928                os_create_task
+ *fill*         0x40082946        0x2 
+ .text.os_sleep
+                0x40082948        0xd build\syscall.o
+                0x40082948                os_sleep
+ *fill*         0x40082955        0x3 
+ .text.os_yield
+                0x40082958        0xd build\syscall.o
+                0x40082958                os_yield
+ *fill*         0x40082965        0x3 
+ .text.os_exit  0x40082968        0xe build\syscall.o
+                0x40082968                os_exit
+ *fill*         0x40082976        0x2 
+ .text.os_kill  0x40082978        0xd build\syscall.o
+                0x40082978                os_kill
+ *fill*         0x40082985        0x3 
+ .text.os_getpid
+                0x40082988        0xd build\syscall.o
+                0x40082988                os_getpid
+ *fill*         0x40082995        0x3 
+ .text.os_sched_select
+                0x40082998        0xd build\syscall.o
+                0x40082998                os_sched_select
+ *fill*         0x400829a5        0x3 
+ .text.os_set_quantum
+                0x400829a8        0xd build\syscall.o
+                0x400829a8                os_set_quantum
+ *fill*         0x400829b5        0x3 
+ .text.sem_wait
+                0x400829b8        0xd build\syscall.o
+                0x400829b8                sem_wait
+ *fill*         0x400829c5        0x3 
+ .text.sem_signal
+                0x400829c8        0xd build\syscall.o
+                0x400829c8                sem_signal
+ *fill*         0x400829d5        0x3 
+ .text.mutex_lock
+                0x400829d8        0xd build\syscall.o
+                0x400829d8                mutex_lock
+ *fill*         0x400829e5        0x3 
+ .text.mutex_unlock
+                0x400829e8        0xd build\syscall.o
+                0x400829e8                mutex_unlock
+ *fill*         0x400829f5        0x3 
+ .text.queue_send
+                0x400829f8        0xf build\syscall.o
+                0x400829f8                queue_send
+ *fill*         0x40082a07        0x1 
+ .text.queue_recv
+                0x40082a08        0xd build\syscall.o
+                0x40082a08                queue_recv
+ *fill*         0x40082a15        0x0 
+ *fill*         0x40082a15        0x3 
+ .text.memset   0x40082a18       0x13 build\klib.o
+                0x40082a18                memset
+ *fill*         0x40082a2b        0x1 
+ .text.memcpy   0x40082a2c       0x17 build\klib.o
+                0x40082a2c                memcpy
+ *fill*         0x40082a43        0x1 
+ .text.strcmp   0x40082a44       0x27 build\klib.o
+                0x40082a44                strcmp
+ *fill*         0x40082a6b        0x1 
+ .text.strncpy  0x40082a6c       0x2b build\klib.o
+                0x40082a6c                strncpy
+ *fill*         0x40082a97        0x0 
+ *fill*         0x40082a97        0x0 
+ *fill*         0x40082a97        0x1 
+ .text.kstrtoi  0x40082a98       0xa5 build\klib.o
+                0x40082a98                kstrtoi
+ *fill*         0x40082b3d        0x0 
+ *fill*         0x40082b3d        0x0 
+ *fill*         0x40082b3d        0x0 
+ *fill*         0x40082b3d        0x0 
+ *fill*         0x40082b3d        0x0 
+ *fill*         0x40082b3d        0x0 
+ *fill*         0x40082b3d        0x0 
+ *fill*         0x40082b3d        0x0 
+ *fill*         0x40082b3d        0x0 
+ *fill*         0x40082b3d        0x0 
+ *fill*         0x40082b3d        0x0 
+ *fill*         0x40082b3d        0x0 
+ *fill*         0x40082b3d        0x3 
+ .text.sem_init
+                0x40082b40        0x8 build\semaphore.o
+                0x40082b40                sem_init
+ *fill*         0x40082b48        0x0 
+ *fill*         0x40082b48        0x0 
+ .text.mutex_init
+                0x40082b48        0x8 build\mutex.o
+                0x40082b48                mutex_init
+ *fill*         0x40082b50        0x0 
+ *fill*         0x40082b50        0x0 
+ *fill*         0x40082b50        0x0 
+ .text.queue_init
+                0x40082b50       0x10 build\queue.o
+                0x40082b50                queue_init
+ *fill*         0x40082b60        0x0 
+ *fill*         0x40082b60        0x0 
+ *fill*         0x40082b60        0x0 
+ *fill*         0x40082b60        0x0 
+ *fill*         0x40082b60        0x0 
+ *fill*         0x40082b60        0x0 
+ *fill*         0x40082b60        0x0 
+ *fill*         0x40082b60        0x0 
+ *fill*         0x40082b60        0x0 
+ .text.timer_enable
+                0x40082b60       0x10 build\timer.o
+                0x40082b60                timer_enable
+ *fill*         0x40082b70        0x0 
+ *fill*         0x40082b70        0x0 
+ *fill*         0x40082b70        0x0 
+ *fill*         0x40082b70        0x0 
+ *fill*         0x40082b70        0x0 
+ *fill*         0x40082b70        0x0 
+ *fill*         0x40082b70        0x0 
+ *fill*         0x40082b70        0x0 
+ *fill*         0x40082b70        0x0 
+ *fill*         0x40082b70        0x0 
+ *fill*         0x40082b70        0x0 
+ *fill*         0x40082b70        0x0 
+ *fill*         0x40082b70        0x0 
+ *fill*         0x40082b70        0x0 
+ .text.hog_task
+                0x40082b70       0x19 build\tasks.o
+ *fill*         0x40082b89        0x0 
+ *fill*         0x40082b89        0x0 
+ *fill*         0x40082b89        0x0 
+ *fill*         0x40082b89        0x0 
+ *fill*         0x40082b89        0x0 
+ *fill*         0x40082b89        0x0 
+ *fill*         0x40082b89        0x0 
+ *fill*         0x40082b89        0x0 
+                0x40082b8c                        . = ALIGN (0x4)
+ *fill*         0x40082b89        0x3 
+
+.data           0x3ffb0000      0xf18
+                0x3ffb0000                        _data_start = .
+ *(.data .data.*)
+ .data.g_quantum
+                0x3ffb0000        0x4 build\scheduler.o
+                0x3ffb0000                g_quantum
+ .data.g_algo   0x3ffb0004        0x4 build\scheduler.o
+                0x3ffb0004                g_algo
+ .data.g_cpu_hz
+                0x3ffb0008        0x4 build\soc.o
+                0x3ffb0008                g_cpu_hz
+ *(.rodata .rodata.* .srodata .srodata.*)
+ .rodata.boot_main.str1.4
+                0x3ffb000c      0xbe7 build\main.o
+                                 0x87 (size before relaxing)
+ .rodata.kernel_init.str1.4
+                0x3ffb0bf3        0x5 build\kernel.o
+ .rodata.kernel_double_fault.str1.4
+                0x3ffb0bf3       0x48 build\kernel.o
+ .rodata.kernel_exc_dispatch.str1.4
+                0x3ffb0bf3       0xbc build\kernel.o
+ .rodata.str1.4
+                0x3ffb0bf3       0x84 build\kernel.o
+ *fill*         0x3ffb0bf3        0x1 
+ .rodata.CSWTCH$12
+                0x3ffb0bf4       0x78 build\kernel.o
+ .rodata.g_kstack_top
+                0x3ffb0c6c        0x4 build\kernel.o
+                0x3ffb0c6c                g_kstack_top
+ .rodata.task_create_at.str1.4
+                0x3ffb0c70       0x29 build\task.o
+ .rodata.task_create_k.str1.4
+                0x3ffb0c70       0x3b build\task.o
+ .rodata.task_state_name.str1.4
+                0x3ffb0c70        0x2 build\task.o
+ .rodata.str1.4
+                0x3ffb0c70       0x49 build\task.o
+ .rodata.CSWTCH$21
+                0x3ffb0c70       0x14 build\task.o
+ .rodata.CSWTCH$19
+                0x3ffb0c84       0x14 build\task.o
+ .rodata.syscall_handle
+                0x3ffb0c98       0x3c build\syscall.o
+ .rodata.kvprintf.str1.4
+                0x3ffb0cd4       0x2d build\klib.o
+ .rodata.kvprintf
+                0x3ffb0cd4       0x84 build\klib.o
+ .rodata.str1.4
+                0x3ffb0d58        0xc build\round_robin.o
+ .rodata.sched_rr
+                0x3ffb0d58       0x10 build\round_robin.o
+                0x3ffb0d58                sched_rr
+ .rodata.str1.4
+                0x3ffb0d68       0x3b build\priority.o
+ .rodata.sched_prio_np
+                0x3ffb0d68       0x10 build\priority.o
+                0x3ffb0d68                sched_prio_np
+ .rodata.sched_prio
+                0x3ffb0d78       0x10 build\priority.o
+                0x3ffb0d78                sched_prio
+ .rodata.iomux_off
+                0x3ffb0d88       0x28 build\gpio.o
+ .rodata.cmd_clear.str1.4
+                0x3ffb0db0        0x8 build\shell.o
+ .rodata.cmd_uptime.str1.4
+                0x3ffb0db0       0x32 build\shell.o
+ .rodata.cmd_help.str1.4
+                0x3ffb0db0        0xb build\shell.o
+ .rodata.cmd_reboot.str1.4
+                0x3ffb0db0       0x10 build\shell.o
+ .rodata.cmd_regs.str1.4
+                0x3ffb0db0       0xa5 build\shell.o
+ .rodata.cmd_sched.str1.4
+                0x3ffb0db0       0x46 build\shell.o
+ .rodata.cmd_mem.str1.4
+                0x3ffb0db0       0xb9 build\shell.o
+ .rodata.cmd_ps.str1.4
+                0x3ffb0db0       0xb1 build\shell.o
+ .rodata.cmd_trace.str1.4
+                0x3ffb0db0       0x12 build\shell.o
+ .rodata.cmd_led.str1.4
+                0x3ffb0db0       0x49 build\shell.o
+ .rodata.cmd_quantum.str1.4
+                0x3ffb0db0       0x11 build\shell.o
+ .rodata.cmd_run.str1.4
+                0x3ffb0db0       0x77 build\shell.o
+ .rodata.cmd_kill.str1.4
+                0x3ffb0db0       0x48 build\shell.o
+ .rodata.shell_task.str1.4
+                0x3ffb0db0       0x63 build\shell.o
+ .rodata.shell_init.str1.4
+                0x3ffb0db0        0x6 build\shell.o
+ .rodata.str1.4
+                0x3ffb0db0      0x202 build\shell.o
+ .rodata.cmds   0x3ffb0db0       0x9c build\shell.o
+ .rodata.task_events.str1.4
+                0x3ffb0e4c       0x26 build\tasks.o
+ .rodata.task_consumer.str1.4
+                0x3ffb0e4c       0x10 build\tasks.o
+ .rodata.task_producer.str1.4
+                0x3ffb0e4c       0x10 build\tasks.o
+ .rodata.ticker_task.str1.4
+                0x3ffb0e4c       0x12 build\tasks.o
+ .rodata.overflow_task.str1.4
+                0x3ffb0e4c       0x22 build\tasks.o
+ .rodata.demo_init.str1.4
+                0x3ffb0e4c       0x33 build\tasks.o
+ .rodata.demo_program_count
+                0x3ffb0e4c        0x4 build\tasks.o
+                0x3ffb0e4c                demo_program_count
+ .rodata.str1.4
+                0x3ffb0e50      0x1bb build\tasks.o
+ .rodata.demo_programs
+                0x3ffb0e50       0xc8 build\tasks.o
+                0x3ffb0e50                demo_programs
+                0x3ffb100c                        . = ALIGN (0x4)
+                0x3ffb0f18                        _data_end = .
+
+.bss            0x3ffb0f20      0xdf0
+                0x3ffb0f20                        _bss_start = .
+ *(.bss .bss.* COMMON)
+ .bss.s_running
+                0x3ffb0f20        0x4 build\kernel.o
+ .bss.g_switches
+                0x3ffb0f24        0x4 build\kernel.o
+                0x3ffb0f24                g_switches
+ *fill*         0x3ffb0f28        0x8 
+ .bss.kstack    0x3ffb0f30      0x800 build\kernel.o
+ .bss.g_current
+                0x3ffb1730        0x4 build\task.o
+                0x3ffb1730                g_current
+ .bss.g_tasks   0x3ffb1734      0x540 build\task.o
+                0x3ffb1734                g_tasks
+ .bss.g_console_mx
+                0x3ffb1c74        0x8 build\syscall.o
+                0x3ffb1c74                g_console_mx
+ .bss.s_policy  0x3ffb1c7c        0x4 build\heap.o
+ .bss.s_corrupt
+                0x3ffb1c80        0x4 build\heap.o
+ .bss.s_fail    0x3ffb1c84        0x4 build\heap.o
+ .bss.s_total   0x3ffb1c88        0x4 build\heap.o
+ .bss.s_head    0x3ffb1c8c        0x4 build\heap.o
+ .bss.s_next    0x3ffb1c90        0x4 build\timer.o
+ .bss.s_period  0x3ffb1c94        0x4 build\timer.o
+ .bss.g_ticks   0x3ffb1c98        0x4 build\timer.o
+                0x3ffb1c98                g_ticks
+ .bss.ev_storage
+                0x3ffb1c9c       0x20 build\tasks.o
+ .bss.ev_q      0x3ffb1cbc       0x18 build\tasks.o
+ .bss.mx_buf    0x3ffb1cd4        0x8 build\tasks.o
+ .bss.sem_full  0x3ffb1cdc        0x8 build\tasks.o
+ .bss.sem_empty
+                0x3ffb1ce4        0x8 build\tasks.o
+ .bss.out_idx   0x3ffb1cec        0x4 build\tasks.o
+ .bss.in_idx    0x3ffb1cf0        0x4 build\tasks.o
+ .bss.buf       0x3ffb1cf4       0x14 build\tasks.o
+ .bss.demo_trace
+                0x3ffb1d08        0x4 build\tasks.o
+                0x3ffb1d08                demo_trace
+                0x3ffb1d10                        . = ALIGN (0x10)
+ *fill*         0x3ffb1d0c        0x4 
+                0x3ffb1d10                        _bss_end = .
+                0x3ffb1d10                        _heap_start = .
+                0x3ffe0000                        _boot_stack_top = (ORIGIN (dram) + LENGTH (dram))
+                0x3ffdf000                        _heap_end = (_boot_stack_top - 0x1000)
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame*)
+OUTPUT(build\kernel.elf elf32-xtensa-le)
+
+.xtensa.info    0x00000000       0x38
+ .xtensa.info   0x00000000       0x38 build\startup.o
+ .xtensa.info   0x00000038        0x0 build\vectors.o
+ .xtensa.info   0x00000038        0x0 build\context.o
+ .xtensa.info   0x00000038        0x0 build\main.o
+ .xtensa.info   0x00000038        0x0 build\kernel.o
+ .xtensa.info   0x00000038        0x0 build\task.o
+ .xtensa.info   0x00000038        0x0 build\syscall.o
+ .xtensa.info   0x00000038        0x0 build\klib.o
+ .xtensa.info   0x00000038        0x0 build\scheduler.o
+ .xtensa.info   0x00000038        0x0 build\round_robin.o
+ .xtensa.info   0x00000038        0x0 build\priority.o
+ .xtensa.info   0x00000038        0x0 build\heap.o
+ .xtensa.info   0x00000038        0x0 build\stack.o
+ .xtensa.info   0x00000038        0x0 build\semaphore.o
+ .xtensa.info   0x00000038        0x0 build\mutex.o
+ .xtensa.info   0x00000038        0x0 build\queue.o
+ .xtensa.info   0x00000038        0x0 build\soc.o
+ .xtensa.info   0x00000038        0x0 build\gpio.o
+ .xtensa.info   0x00000038        0x0 build\uart.o
+ .xtensa.info   0x00000038        0x0 build\timer.o
+ .xtensa.info   0x00000038        0x0 build\shell.o
+ .xtensa.info   0x00000038        0x0 build\tasks.o
+
+.debug_frame    0x00000000      0xce4
+ .debug_frame   0x00000000       0x34 build\main.o
+ .debug_frame   0x00000034       0xcc build\kernel.o
+ .debug_frame   0x00000100      0x180 build\task.o
+ .debug_frame   0x00000280      0x178 build\syscall.o
+ .debug_frame   0x000003f8      0x108 build\klib.o
+ .debug_frame   0x00000500       0x40 build\scheduler.o
+ .debug_frame   0x00000540       0x40 build\round_robin.o
+ .debug_frame   0x00000580       0x60 build\priority.o
+ .debug_frame   0x000005e0       0x60 build\heap.o
+ .debug_frame   0x00000640       0x58 build\stack.o
+ .debug_frame   0x00000698       0x68 build\semaphore.o
+ .debug_frame   0x00000700       0x80 build\mutex.o
+ .debug_frame   0x00000780       0x68 build\queue.o
+ .debug_frame   0x000007e8       0x30 build\soc.o
+ .debug_frame   0x00000818       0x50 build\gpio.o
+ .debug_frame   0x00000868       0x50 build\uart.o
+ .debug_frame   0x000008b8       0x60 build\timer.o
+ .debug_frame   0x00000918      0x204 build\shell.o
+ .debug_frame   0x00000b1c      0x1c8 build\tasks.o
+
+.debug_info     0x00000000     0x7be4
+ .debug_info    0x00000000      0x22c build\main.o
+ .debug_info    0x0000022c      0xab0 build\kernel.o
+ .debug_info    0x00000cdc      0xc55 build\task.o
+ .debug_info    0x00001931     0x1279 build\syscall.o
+ .debug_info    0x00002baa      0xa1e build\klib.o
+ .debug_info    0x000035c8      0x39f build\scheduler.o
+ .debug_info    0x00003967      0x3b5 build\round_robin.o
+ .debug_info    0x00003d1c      0x3f4 build\priority.o
+ .debug_info    0x00004110      0x49f build\heap.o
+ .debug_info    0x000045af      0x1d3 build\stack.o
+ .debug_info    0x00004782      0x381 build\semaphore.o
+ .debug_info    0x00004b03      0x3dd build\mutex.o
+ .debug_info    0x00004ee0      0x420 build\queue.o
+ .debug_info    0x00005300      0x188 build\soc.o
+ .debug_info    0x00005488      0x26b build\gpio.o
+ .debug_info    0x000056f3      0x183 build\uart.o
+ .debug_info    0x00005876      0x2bc build\timer.o
+ .debug_info    0x00005b32     0x1349 build\shell.o
+ .debug_info    0x00006e7b      0xd69 build\tasks.o
+
+.debug_abbrev   0x00000000     0x26a3
+ .debug_abbrev  0x00000000       0xf2 build\main.o
+ .debug_abbrev  0x000000f2      0x3d1 build\kernel.o
+ .debug_abbrev  0x000004c3      0x366 build\task.o
+ .debug_abbrev  0x00000829      0x34b build\syscall.o
+ .debug_abbrev  0x00000b74      0x291 build\klib.o
+ .debug_abbrev  0x00000e05      0x186 build\scheduler.o
+ .debug_abbrev  0x00000f8b      0x1df build\round_robin.o
+ .debug_abbrev  0x0000116a      0x1b5 build\priority.o
+ .debug_abbrev  0x0000131f      0x1f0 build\heap.o
+ .debug_abbrev  0x0000150f      0x112 build\stack.o
+ .debug_abbrev  0x00001621      0x1d0 build\semaphore.o
+ .debug_abbrev  0x000017f1      0x1cc build\mutex.o
+ .debug_abbrev  0x000019bd      0x1c2 build\queue.o
+ .debug_abbrev  0x00001b7f      0x10c build\soc.o
+ .debug_abbrev  0x00001c8b      0x186 build\gpio.o
+ .debug_abbrev  0x00001e11      0x138 build\uart.o
+ .debug_abbrev  0x00001f49      0x117 build\timer.o
+ .debug_abbrev  0x00002060      0x390 build\shell.o
+ .debug_abbrev  0x000023f0      0x2b3 build\tasks.o
+
+.debug_aranges  0x00000000      0x588
+ .debug_aranges
+                0x00000000       0x20 build\main.o
+ .debug_aranges
+                0x00000020       0x48 build\kernel.o
+ .debug_aranges
+                0x00000068       0x88 build\task.o
+ .debug_aranges
+                0x000000f0       0xb8 build\syscall.o
+ .debug_aranges
+                0x000001a8       0x70 build\klib.o
+ .debug_aranges
+                0x00000218       0x30 build\scheduler.o
+ .debug_aranges
+                0x00000248       0x28 build\round_robin.o
+ .debug_aranges
+                0x00000270       0x30 build\priority.o
+ .debug_aranges
+                0x000002a0       0x40 build\heap.o
+ .debug_aranges
+                0x000002e0       0x30 build\stack.o
+ .debug_aranges
+                0x00000310       0x30 build\semaphore.o
+ .debug_aranges
+                0x00000340       0x38 build\mutex.o
+ .debug_aranges
+                0x00000378       0x30 build\queue.o
+ .debug_aranges
+                0x000003a8       0x28 build\soc.o
+ .debug_aranges
+                0x000003d0       0x38 build\gpio.o
+ .debug_aranges
+                0x00000408       0x38 build\uart.o
+ .debug_aranges
+                0x00000440       0x40 build\timer.o
+ .debug_aranges
+                0x00000480       0x90 build\shell.o
+ .debug_aranges
+                0x00000510       0x78 build\tasks.o
+
+.debug_rnglists
+                0x00000000      0x7c7
+ .debug_rnglists
+                0x00000000       0x14 build\main.o
+ .debug_rnglists
+                0x00000014       0x70 build\kernel.o
+ .debug_rnglists
+                0x00000084      0x120 build\task.o
+ .debug_rnglists
+                0x000001a4      0x10a build\syscall.o
+ .debug_rnglists
+                0x000002ae      0x159 build\klib.o
+ .debug_rnglists
+                0x00000407       0x2b build\scheduler.o
+ .debug_rnglists
+                0x00000432       0x28 build\round_robin.o
+ .debug_rnglists
+                0x0000045a       0x2b build\priority.o
+ .debug_rnglists
+                0x00000485       0x61 build\heap.o
+ .debug_rnglists
+                0x000004e6       0x2b build\stack.o
+ .debug_rnglists
+                0x00000511       0x1f build\semaphore.o
+ .debug_rnglists
+                0x00000530       0x25 build\mutex.o
+ .debug_rnglists
+                0x00000555       0x1f build\queue.o
+ .debug_rnglists
+                0x00000574       0x40 build\soc.o
+ .debug_rnglists
+                0x000005b4       0x35 build\gpio.o
+ .debug_rnglists
+                0x000005e9       0x31 build\uart.o
+ .debug_rnglists
+                0x0000061a       0x2b build\timer.o
+ .debug_rnglists
+                0x00000645      0x11e build\shell.o
+ .debug_rnglists
+                0x00000763       0x64 build\tasks.o
+
+.debug_line     0x00000000     0x88f1
+ .debug_line    0x00000000      0x119 build\main.o
+ .debug_line    0x00000119      0x88b build\kernel.o
+ .debug_line    0x000009a4     0x117c build\task.o
+ .debug_line    0x00001b20      0xe64 build\syscall.o
+ .debug_line    0x00002984     0x1f6d build\klib.o
+ .debug_line    0x000048f1      0x19b build\scheduler.o
+ .debug_line    0x00004a8c      0x20a build\round_robin.o
+ .debug_line    0x00004c96      0x27f build\priority.o
+ .debug_line    0x00004f15      0x8a7 build\heap.o
+ .debug_line    0x000057bc      0x29d build\stack.o
+ .debug_line    0x00005a59      0x1d2 build\semaphore.o
+ .debug_line    0x00005c2b      0x2c3 build\mutex.o
+ .debug_line    0x00005eee      0x3a8 build\queue.o
+ .debug_line    0x00006296      0x241 build\soc.o
+ .debug_line    0x000064d7      0x3a2 build\gpio.o
+ .debug_line    0x00006879      0x292 build\uart.o
+ .debug_line    0x00006b0b      0x2e2 build\timer.o
+ .debug_line    0x00006ded     0x1325 build\shell.o
+ .debug_line    0x00008112      0x7df build\tasks.o
+
+.debug_str      0x00000000      0xc56
+ .debug_str     0x00000000      0xc56 build\main.o
+                                0x236 (size before relaxing)
+ .debug_str     0x00000c56      0x4bd build\kernel.o
+ .debug_str     0x00000c56      0x439 build\task.o
+ .debug_str     0x00000c56      0x5af build\syscall.o
+ .debug_str     0x00000c56      0x28d build\klib.o
+ .debug_str     0x00000c56      0x317 build\scheduler.o
+ .debug_str     0x00000c56      0x2ec build\round_robin.o
+ .debug_str     0x00000c56      0x313 build\priority.o
+ .debug_str     0x00000c56      0x2b7 build\heap.o
+ .debug_str     0x00000c56      0x1dc build\stack.o
+ .debug_str     0x00000c56      0x2c6 build\semaphore.o
+ .debug_str     0x00000c56      0x2d8 build\mutex.o
+ .debug_str     0x00000c56      0x2d7 build\queue.o
+ .debug_str     0x00000c56      0x1ae build\soc.o
+ .debug_str     0x00000c56      0x211 build\gpio.o
+ .debug_str     0x00000c56      0x1c9 build\uart.o
+ .debug_str     0x00000c56      0x1ec build\timer.o
+ .debug_str     0x00000c56      0x5a4 build\shell.o
+ .debug_str     0x00000c56      0x4ba build\tasks.o
+
+.debug_line_str
+                0x00000000      0x28a
+ .debug_line_str
+                0x00000000      0x28a build\main.o
+                                0x129 (size before relaxing)
+ .debug_line_str
+                0x0000028a      0x135 build\kernel.o
+ .debug_line_str
+                0x0000028a      0x13e build\task.o
+ .debug_line_str
+                0x0000028a      0x163 build\syscall.o
+ .debug_line_str
+                0x0000028a      0x104 build\klib.o
+ .debug_line_str
+                0x0000028a      0x100 build\scheduler.o
+ .debug_line_str
+                0x0000028a      0x106 build\round_robin.o
+ .debug_line_str
+                0x0000028a       0xfd build\priority.o
+ .debug_line_str
+                0x0000028a       0xe2 build\heap.o
+ .debug_line_str
+                0x0000028a       0xd5 build\stack.o
+ .debug_line_str
+                0x0000028a      0x105 build\semaphore.o
+ .debug_line_str
+                0x0000028a       0xf5 build\mutex.o
+ .debug_line_str
+                0x0000028a       0xf5 build\queue.o
+ .debug_line_str
+                0x0000028a       0xd6 build\soc.o
+ .debug_line_str
+                0x0000028a       0xda build\gpio.o
+ .debug_line_str
+                0x0000028a       0xd9 build\uart.o
+ .debug_line_str
+                0x0000028a       0xe4 build\timer.o
+ .debug_line_str
+                0x0000028a      0x156 build\shell.o
+ .debug_line_str
+                0x0000028a      0x138 build\tasks.o
+
+.debug_loclists
+                0x00000000     0x4369
+ .debug_loclists
+                0x00000000      0x27e build\kernel.o
+ .debug_loclists
+                0x0000027e      0x71a build\task.o
+ .debug_loclists
+                0x00000998      0x988 build\syscall.o
+ .debug_loclists
+                0x00001320     0x1ade build\klib.o
+ .debug_loclists
+                0x00002dfe       0x69 build\scheduler.o
+ .debug_loclists
+                0x00002e67       0xc0 build\round_robin.o
+ .debug_loclists
+                0x00002f27       0xeb build\priority.o
+ .debug_loclists
+                0x00003012      0x155 build\heap.o
+ .debug_loclists
+                0x00003167      0x154 build\stack.o
+ .debug_loclists
+                0x000032bb       0x8d build\semaphore.o
+ .debug_loclists
+                0x00003348      0x104 build\mutex.o
+ .debug_loclists
+                0x0000344c       0xe0 build\queue.o
+ .debug_loclists
+                0x0000352c       0x82 build\soc.o
+ .debug_loclists
+                0x000035ae      0x1ad build\gpio.o
+ .debug_loclists
+                0x0000375b       0xbf build\uart.o
+ .debug_loclists
+                0x0000381a       0xc7 build\timer.o
+ .debug_loclists
+                0x000038e1      0x8a1 build\shell.o
+ .debug_loclists
+                0x00004182      0x1e7 build\tasks.o
